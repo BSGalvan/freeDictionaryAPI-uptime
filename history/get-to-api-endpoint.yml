@@ -1,7 +1,7 @@
 url: https://api.dictionaryapi.dev/api/v2/entries/en/hello
 status: up
 code: 200
-responseTime: 95
-lastUpdated: 2026-11-28T04:35:20.655Z
+responseTime: 87
+lastUpdated: 2026-11-29T03:33:09.340Z
 startTime: 2022-08-16T09:41:20.000Z
 generator: Upptime <https://github.com/upptime/upptime>
